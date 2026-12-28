@@ -1,4 +1,4 @@
-# My github practice
+# My github
 My name is nikita vaskar
 
 
