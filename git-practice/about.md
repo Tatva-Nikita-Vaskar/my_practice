@@ -1,2 +1,3 @@
 # About me
-My name is nikita vaskar
+My name is Nikita Vaskar
+git
