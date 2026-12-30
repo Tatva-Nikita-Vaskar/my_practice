@@ -1,0 +1,69 @@
+
+.page {
+    display: flex;
+    gap: 16px;
+}
+
+.menu {
+    width: 200px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.menu a {
+    color: rgb(7, 11, 11);
+    padding: 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.content {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+
+    .page {
+        flex-direction: row;
+        gap: 5px;
+    }
+
+    .menu {
+        width: 120px;
+        padding: 10px;
+        flex-shrink: 0;
+        font-size: 15px;
+    }
+
+    .content {
+        flex: 1;
+        min-width: 0;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 450px;
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
