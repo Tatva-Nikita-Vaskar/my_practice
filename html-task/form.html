@@ -1,0 +1,54 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Same Side Menu -->
+  <div class="menu">
+    <h1>Tatva Technology</h1>
+    <a href="list.html">Employee</a>
+     <a href="form.html">Add Employee</a>
+  </div>
+
+  <!-- Add Employee Form -->
+  <main class="content">
+
+    <h1>Add Employee</h1>
+
+    <form>
+      <label for="name">Full name</label>
+      <input id="name" name="name" required>
+
+      <label for="email">Work Email</label>
+      <input id="email" name="email" required>
+
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" required>
+
+      <label for="department">Department</label>
+      <select id="department" name="department" required>
+        <option>Sales</option>
+        <option>Development</option>
+      </select>
+
+      <label for="date">Joining Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <button type="submit">Save</button>
+    </form>
+
+  </main>
+
+</div>
+
+</body>
+</html>

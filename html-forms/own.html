@@ -1,23 +1,54 @@
-<form>
-  <label for="name">Full name</label>
-  <input id="name" name="name" required>
 
-  <!-- work email, phone, department, joining date -->
-  <label for="email"> Work Email</label>
-  <input id="email" name="email" required>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-  <label for="phone">Phone</label>
-  <input id="phone" name="phone" required>
+<div class="page">
 
-  <label for="department">Department</label>
-  <select id="department" name="department" required>
-    <option>Sales</option>
-    <option>Development</option>
-  </select>
+  <!-- Same Side Menu -->
+  <div class="menu">
+    <h2>HR Management</h2>
+    <a href="#">Dashboard</a>
+    <a href="form.html">Add Employee</a>
+    <a href="list.html">Employee List</a>
+  </div>
 
-  <label for="date">Joining Date</label>
-  <input  type="date" id="date" name="date" required>
+  <!-- Add Employee Form -->
+  <main class="content">
 
+    <h1>Add Employee</h1>
 
-  <button type="submit">Save</button>
-</form>
+    <form>
+      <label for="name">Full name</label>
+      <input id="name" name="name" required>
+
+      <label for="email">Work Email</label>
+      <input id="email" name="email" required>
+
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" required>
+
+      <label for="department">Department</label>
+      <select id="department" name="department" required>
+        <option>Sales</option>
+        <option>Development</option>
+      </select>
+
+      <label for="date">Joining Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <button type="submit">Save</button>
+    </form>
+
+  </main>
+
+</div>
+
+</body>
+</html>
